@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "kp-0002",
+  "name": "Sage studio",
+  "tones": [
+    { "oklch": [0.9519, 0.0082, 121.63], "weight": 0.20 },
+    { "oklch": [0.8351, 0.0294, 128.86], "weight": 0.20 },
+    { "oklch": [0.6701, 0.0477, 132.92], "weight": 0.20 },
+    { "oklch": [0.4934, 0.0491, 135.75], "weight": 0.20 },
+    { "oklch": [0.2705, 0.0267, 142.66], "weight": 0.20 }
+  ],
+  "tags": {
+    "mood": ["natural", "earthy", "elegant", "serious"],
+    "light": ["noon"],
+    "season": [],
+    "material": ["patina"],
+    "place": ["urban"],
+    "era": [],
+    "audience": ["professional"],
+    "industry": []
+  },
+  "lens": {},
+  "source": { "kind": "original", "note": "" },
+  "curator": "visar",
+  "added": "2026-12-07",
+  "revision": 1
+}

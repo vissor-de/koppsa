@@ -1,0 +1,247 @@
+import CryptoKit
+import Foundation
+import KoppsaTokens
+
+public struct ExportPlan: Sendable, Hashable {
+    public let items: [PlanItem]
+
+    public var hasConflicts: Bool { items.contains { $0.isConflict } }
+}
+
+public struct PlanItem: Sendable, Hashable {
+    public let file: ExportFile
+    public let action: PlanAction
+    /// SHA-256 of the file on disk when the plan was made; nil when there was none.
+    let diskHash: String?
+    /// The file on disk when the plan was made, for showing what changed; nil when there was none.
+    public let disk: Data?
+
+    var isConflict: Bool {
+        if case .conflict = action { return true }
+        return false
+    }
+}
+
+public enum PlanAction: Sendable, Hashable {
+    case create
+    case overwrite
+    case unchanged
+    case conflict(ConflictReason)
+}
+
+public enum ConflictReason: Sendable, Hashable {
+    /// Koppsa's header, but the content differs from what Koppsa last wrote.
+    case editedSinceLastExport
+    /// No Koppsa header.
+    case notKoppsaFile
+    /// Koppsa's header, but this preset never wrote it.
+    case notTracked
+}
+
+public enum Resolution: Sendable, Hashable {
+    case overwrite
+    /// Writes "<base> 2<ext>" (then 3, …) beside it; not tracked.
+    case saveNextTo
+    case skip
+}
+
+/// The files of a preset and writing them with the overwrite check (doc 05, 9).
+public enum ExportWriter {
+    /// The preset's files in format order: css, tailwind, the three DTCG files, colors.md.
+    public static func files(for preset: ExportPreset, tokens: TokenSystem, context: ExportContext) throws -> [ExportFile] {
+        var out = [ExportFile]()
+        for format in ExportFormat.normalised(preset.formats) {
+            switch format {
+            case .css:
+                out.append(ExportFile(name: CSSExporter.fileName,
+                                      contents: try CSSExporter.export(tokens, context: context, options: preset.css,
+                                                                       colorFormat: preset.colorFormat)))
+            case .tailwind:
+                out.append(ExportFile(name: TailwindExporter.fileName,
+                                      contents: try TailwindExporter.export(tokens, context: context, options: preset.tailwind,
+                                                                            colorFormat: preset.colorFormat)))
+            case .dtcg:
+                out += try DTCGExporter.export(tokens, context: context, options: preset.dtcg, colorFormat: preset.colorFormat)
+            case .markdown:
+                out.append(ExportFile(name: MarkdownExporter.fileName,
+                                      contents: try MarkdownExporter.export(tokens, context: context, options: preset.markdown,
+                                                                            colorFormat: preset.colorFormat)))
+            }
+        }
+        // E80: the preset itself, next to the files it made (Settings: "Presets are saved as koppsa-export.json next
+        // to the files").
+        if !out.isEmpty { out.append(try presetFile(preset, context: context)) }
+        return out
+    }
+
+    public static let presetFileName = "koppsa-export.json"
+
+    /// The preset's settings as JSON: what was exported and how. Nothing about the folder or what was written, so it
+    /// changes only when the settings (or the header's version or date) do.
+    static func presetFile(_ preset: ExportPreset, context: ExportContext) throws -> ExportFile {
+        struct Shared: Encodable {
+            let description: String
+            let name: String
+            let formats: [ExportFormat]
+            let colorFormat: ColorFormat
+            let css: CSSOptions
+            let tailwind: TailwindOptions
+            let dtcg: DTCGOptions
+            let markdown: MarkdownOptions
+
+            enum CodingKeys: String, CodingKey {
+                case description = "$description", name, formats, colorFormat, css, tailwind, dtcg, markdown
+            }
+        }
+        let shared = Shared(description: "\(marker)\(context.appVersion). Palette: \(context.paletteName). \(context.date). "
+                                + "The export preset these files were made with.",
+                            name: preset.name, formats: ExportFormat.normalised(preset.formats),
+                            colorFormat: preset.colorFormat, css: preset.css, tailwind: preset.tailwind, dtcg: preset.dtcg,
+                            markdown: preset.markdown)
+        let encoder = JSONEncoder()
+        encoder.outputFormatting = [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes]
+        let data = try encoder.encode(shared)
+        return ExportFile(name: presetFileName, contents: String(decoding: data, as: UTF8.self) + "\n")
+    }
+
+    public static func sha256(_ data: Data) -> String {
+        SHA256.hash(data: data).map { String(format: "%02x", $0) }.joined()
+    }
+
+    static let marker = "Generated by Koppsa "
+
+    /// Whether a file carries Koppsa's header: the first line of CSS, the third line of colors.md, the "$description"
+    /// of a .tokens.json file (which must parse).
+    static func isKoppsaFile(name: String, data: Data) -> Bool {
+        if name.hasSuffix(".tokens.json") || name == presetFileName {
+            guard let object = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+                  let description = object["$description"] as? String else { return false }
+            return description.hasPrefix(marker)
+        }
+        let text = String(decoding: data, as: UTF8.self)
+        let lines = text.split(separator: "\n", maxSplits: 3, omittingEmptySubsequences: false)
+        if name.hasSuffix(".md") { return lines.count > 2 && lines[2].hasPrefix(marker) }
+        return lines.first?.hasPrefix("/* " + marker) ?? false
+    }
+
+    static func read(_ url: URL) -> Data? { try? Data(contentsOf: url) }
+
+    /// What writing each file would do.
+    public static func plan(files: [ExportFile], in folder: URL, preset: ExportPreset) -> ExportPlan {
+        let stored = Dictionary(preset.lastWritten.map { ($0.name, $0.sha256) }, uniquingKeysWith: { a, _ in a })
+        let items = files.map { file -> PlanItem in
+            guard let disk = read(folder.appendingPathComponent(file.name)) else {
+                return PlanItem(file: file, action: .create, diskHash: nil, disk: nil)
+            }
+            let hash = sha256(disk)
+            let action: PlanAction
+            if disk == Data(file.contents.utf8) {
+                action = .unchanged
+            } else if !isKoppsaFile(name: file.name, data: disk) {
+                action = .conflict(.notKoppsaFile)
+            } else if preset.replacesKoppsaFiles {
+                // "Don't ask again for files Koppsa wrote".
+                action = .overwrite
+            } else if let last = stored[file.name] {
+                action = last == hash ? .overwrite : .conflict(.editedSinceLastExport)
+            } else {
+                action = .conflict(.notTracked)
+            }
+            return PlanItem(file: file, action: action, diskHash: hash, disk: disk)
+        }
+        return ExportPlan(items: items)
+    }
+
+    /// "<base> 2<ext>", then 3, …: the first name not in the folder. ext is ".tokens.json" for DTCG files and the last
+    /// extension otherwise.
+    static func nextName(_ name: String, in folder: URL) -> String {
+        let ext = name.hasSuffix(".tokens.json") ? ".tokens.json"
+            : (name.contains(".") ? "." + (name.split(separator: ".").last.map(String.init) ?? "") : "")
+        let base = String(name.dropLast(ext.count))
+        var n = 2
+        while FileManager.default.fileExists(atPath: folder.appendingPathComponent("\(base) \(n)\(ext)").path) { n += 1 }
+        return "\(base) \(n)\(ext)"
+    }
+
+    /// Writes a plan. Every conflict needs a resolution, and every file must still be as the plan saw it; otherwise
+    /// nothing is written. Returns the preset with lastWritten (files Koppsa wrote or confirmed, by tracked name) and
+    /// lastExport updated, the names written and the names skipped.
+    public static func write(plan: ExportPlan, resolutions: [String: Resolution], in folder: URL, preset: ExportPreset,
+                             date: Date) throws -> (preset: ExportPreset, written: [String], skipped: [String]) {
+        try write(plan: plan, resolutions: resolutions, in: folder, preset: preset, date: date, atomic: atomicWrite)
+    }
+
+    static func write(plan: ExportPlan, resolutions: [String: Resolution], in folder: URL, preset: ExportPreset,
+                      date: Date, atomic: (Data, URL) throws -> Void)
+        throws -> (preset: ExportPreset, written: [String], skipped: [String]) {
+        for item in plan.items where item.isConflict && resolutions[item.file.name] == nil {
+            throw ExportError.missingResolution(item.file.name)
+        }
+        for item in plan.items where read(folder.appendingPathComponent(item.file.name)).map(sha256) != item.diskHash {
+            throw ExportError.changedSincePlan
+        }
+        var tracked = Dictionary(preset.lastWritten.map { ($0.name, $0.sha256) }, uniquingKeysWith: { a, _ in a })
+        var written = [String](), skipped = [String]()
+        do {
+        for item in plan.items {
+            let name = item.file.name
+            let data = Data(item.file.contents.utf8)
+            func put(_ target: String) throws {
+                try atomic(data, folder.appendingPathComponent(target))
+                written.append(target)
+            }
+            switch item.action {
+            case .create, .overwrite:
+                try put(name)
+                tracked[name] = sha256(data)
+            case .unchanged:
+                tracked[name] = sha256(data)
+            case .conflict:
+                // Safe: a missing resolution is thrown before this point.
+                switch resolutions[name]! {
+                case .overwrite:
+                    try put(name)
+                    tracked[name] = sha256(data)
+                case .saveNextTo:
+                    try put(nextName(name, in: folder))
+                    tracked[name] = nil
+                case .skip:
+                    skipped.append(name)
+                    tracked[name] = nil
+                }
+            }
+        }
+        } catch {
+            // Audit 1, S22: the files written before the failure are Koppsa's now; the caller keeps that record, so
+            // the next export does not call them changed outside.
+            guard !written.isEmpty else { throw error }
+            var out = preset
+            out.lastWritten = tracked.map { WrittenFile(name: $0.key, sha256: $0.value) }.sorted { $0.name < $1.name }
+            throw PartialWrite(preset: out, written: written, underlying: error)
+        }
+        var out = preset
+        out.lastWritten = tracked.map { WrittenFile(name: $0.key, sha256: $0.value) }.sorted { $0.name < $1.name }
+        out.lastExport = date
+        return (out, written, skipped)
+    }
+
+    /// A batch that failed partway: the preset recording the files already written, and the failure.
+    struct PartialWrite: Error {
+        let preset: ExportPreset
+        let written: [String]
+        let underlying: Error
+    }
+
+    /// A temporary file in the same folder, then a rename over the destination.
+    static func atomicWrite(_ data: Data, to url: URL) throws {
+        let temporary = url.deletingLastPathComponent()
+            .appendingPathComponent(".\(url.lastPathComponent).\(UUID().uuidString).tmp")
+        do {
+            try data.write(to: temporary)
+            try PaletteStore.rename(temporary, url)
+        } catch {
+            try? FileManager.default.removeItem(at: temporary)
+            throw StoreError.writing(error)
+        }
+    }
+}

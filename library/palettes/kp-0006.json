@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "kp-0006",
+  "name": "Glacier",
+  "tones": [
+    { "oklch": [0.9755, 0.0075, 228.85], "weight": 0.20 },
+    { "oklch": [0.9110, 0.0280, 225.71], "weight": 0.20 },
+    { "oklch": [0.7900, 0.0672, 226.46], "weight": 0.20 },
+    { "oklch": [0.6148, 0.0956, 230.04], "weight": 0.20, "accent": true },
+    { "oklch": [0.3098, 0.0519, 236.40], "weight": 0.20 }
+  ],
+  "tags": {
+    "mood": ["elegant", "serious"],
+    "light": [],
+    "season": [],
+    "material": ["patina"],
+    "place": [],
+    "era": [],
+    "audience": ["professional"],
+    "industry": []
+  },
+  "lens": {},
+  "source": { "kind": "original", "note": "" },
+  "curator": "visar",
+  "added": "2026-12-07",
+  "revision": 1
+}

@@ -1,0 +1,172 @@
+name: Koppsa
+options:
+  bundleIdPrefix: de.vissor
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+  configs:
+    Release:
+      ARCHS: "arm64 x86_64"
+      ONLY_ACTIVE_ARCH: NO
+packages:
+  KoppsaColor:
+    path: Packages/KoppsaColor
+  KoppsaEngine:
+    path: Packages/KoppsaEngine
+  KoppsaTopic:
+    path: Packages/KoppsaTopic
+  KoppsaLibrary:
+    path: Packages/KoppsaLibrary
+  KoppsaTokens:
+    path: Packages/KoppsaTokens
+  KoppsaStore:
+    path: Packages/KoppsaStore
+  KoppsaWallpaper:
+    path: Packages/KoppsaWallpaper
+targets:
+  Koppsa:
+    type: application
+    platform: macOS
+    sources:
+      - path: App
+        excludes:
+          - .gitkeep
+          - Resources/Fonts
+          - Resources/Fonts/**
+          - Resources/AppIcon.icon
+      # The app icon for macOS 26 and later: an Icon Composer icon, compiled by actool with the asset catalog.
+      # Rendered with AppIcon.appiconset by scripts/render-app-icon.swift from design/brand/Icon.dc.html.
+      - path: App/Resources/AppIcon.icon
+        type: file
+        buildPhase: resources
+      # A folder reference, so the fonts land in Contents/Resources/Fonts (ATSApplicationFontsPath).
+      - path: App/Resources/Fonts
+        type: folder
+        buildPhase: resources
+      # The topic vocabulary, industries and token naming (doc 03), read at launch into TopicData.
+      - path: library/vocabulary.json
+        buildPhase: resources
+      - path: library/industries.json
+        buildPhase: resources
+      - path: library/naming.json
+        buildPhase: resources
+      # The library's licence, shown in the Library inspector (doc 04 section 12).
+      - path: library/LICENSE-LIBRARY.md
+        buildPhase: resources
+    preBuildScripts:
+      - name: Build library
+        script: '"$SRCROOT/scripts/build-library.sh"'
+        basedOnDependencyAnalysis: false
+    dependencies:
+      - package: KoppsaColor
+      - package: KoppsaEngine
+      - package: KoppsaTopic
+      - package: KoppsaLibrary
+      - package: KoppsaTokens
+      - package: KoppsaStore
+      - package: KoppsaWallpaper
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Koppsa
+        CFBundleName: Koppsa
+        # Remove Language setting: English only, whatever languages are stored for the app.
+        CFBundleLocalizations: [en]
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        LSApplicationCategoryType: public.app-category.graphics-design
+        NSHumanReadableCopyright: "© 2026 Vissor"
+        ATSApplicationFontsPath: Fonts
+    entitlements:
+      path: App/Koppsa.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.files.user-selected.read-write: true
+        com.apple.security.files.bookmarks.app-scope: true
+        com.apple.security.network.client: true
+    settings:
+      base:
+        PRODUCT_NAME: Koppsa
+        PRODUCT_BUNDLE_IDENTIFIER: de.vissor.koppsa
+        INFOPLIST_KEY_CFBundleDisplayName: Koppsa
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual
+        DEVELOPMENT_TEAM: ""
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_ENTITLEMENTS: App/Koppsa.entitlements
+        GENERATE_INFOPLIST_FILE: NO
+        COMBINE_HIDPI_IMAGES: YES
+        # The app icon: AppIcon.icon (macOS 26 and later) and, by the same name, AppIcon.appiconset in the
+        # asset catalog for toolchains without Icon Composer support. Both from scripts/render-app-icon.swift.
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+      configs:
+        Release:
+          CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+  KoppsaAppTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: AppTests
+        excludes:
+          - Golden/**
+      # Phase I3: the Fuji end-to-end flow's golden exports, as a folder (two flows with the same file names).
+      - path: AppTests/Golden/FujiE2E
+        type: folder
+        buildPhase: resources
+      # Read by the colour test at test time (the sandboxed test host cannot read the repo).
+      - path: docs/07-screen-design.md
+        buildPhase: resources
+      # Token naming for the store fixtures of the shell test.
+      - path: library/naming.json
+        buildPhase: resources
+      # The Fuji dawn photo for the Image door tests (build plan C2).
+      - path: design/app/fuji.jpg
+        buildPhase: resources
+    postCompileScripts:
+      # The app's Swift sources, for the source scans (the sandboxed test host cannot read the repo).
+      - name: Copy app sources for the source scans
+        script: |
+          dest="$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/AppSource/App"
+          rm -rf "$dest"
+          mkdir -p "$dest"
+          rsync -a --include='*/' --include='*.swift' --exclude='*' "$SRCROOT/App/" "$dest/"
+        basedOnDependencyAnalysis: false
+    dependencies:
+      - target: Koppsa
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.vissor.koppsa.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Koppsa.app/Contents/MacOS/Koppsa"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual
+        DEVELOPMENT_TEAM: ""
+schemes:
+  Koppsa:
+    shared: true
+    build:
+      targets:
+        Koppsa: all
+    test:
+      targets:
+        - KoppsaAppTests
+        - package: KoppsaColor/KoppsaColorTests
+        - package: KoppsaEngine/KoppsaEngineTests
+        - package: KoppsaTopic/KoppsaTopicTests
+        - package: KoppsaLibrary/KoppsaLibraryTests
+        - package: KoppsaTokens/KoppsaTokensTests
+        - package: KoppsaStore/KoppsaStoreTests
+        - package: KoppsaWallpaper/KoppsaWallpaperTests
+    run:
+      config: Debug
+    archive:
+      config: Release

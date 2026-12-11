@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "kp-0003",
+  "name": "Coastal noon",
+  "tones": [
+    { "oklch": [0.9673, 0.0070, 88.64], "weight": 0.20 },
+    { "oklch": [0.8699, 0.0904, 82.09], "weight": 0.20, "accent": true },
+    { "oklch": [0.6715, 0.0866, 216.43], "weight": 0.20 },
+    { "oklch": [0.5076, 0.0860, 226.21], "weight": 0.20 },
+    { "oklch": [0.2734, 0.0468, 247.77], "weight": 0.20 }
+  ],
+  "tags": {
+    "mood": ["cool", "fresh"],
+    "light": [],
+    "season": ["winter"],
+    "material": ["denim"],
+    "place": ["mountain"],
+    "era": [],
+    "audience": [],
+    "industry": []
+  },
+  "lens": {},
+  "source": { "kind": "original", "note": "" },
+  "curator": "visar",
+  "added": "2026-12-07",
+  "revision": 1
+}

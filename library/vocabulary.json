@@ -1,0 +1,2432 @@
+[
+  {
+    "id": "calm",
+    "group": "mood",
+    "forms": [
+      "calm",
+      "calming",
+      "tranquil",
+      "peaceful",
+      "still"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.78,
+        "tolerance": 0.12,
+        "strength": 0.6
+      },
+      "contrast": {
+        "ideal": 0.45,
+        "tolerance": 0.15,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.05,
+        "tolerance": 0.03,
+        "strength": 0.8
+      },
+      "spread": {
+        "ideal": 0.25,
+        "tolerance": 0.15,
+        "strength": 0.5
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": [
+      "loud",
+      "energetic"
+    ]
+  },
+  {
+    "id": "quiet",
+    "group": "mood",
+    "forms": [
+      "quiet",
+      "hushed",
+      "muted",
+      "subdued"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.75,
+        "tolerance": 0.12,
+        "strength": 0.5
+      },
+      "contrast": {
+        "ideal": 0.4,
+        "tolerance": 0.15,
+        "strength": 0.6
+      },
+      "chroma": {
+        "ideal": 0.04,
+        "tolerance": 0.03,
+        "strength": 0.8
+      },
+      "spread": {
+        "ideal": 0.2,
+        "tolerance": 0.15,
+        "strength": 0.5
+      },
+      "neutral": {
+        "ideal": 0.5,
+        "tolerance": 0.2,
+        "strength": 0.4
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": [
+      "loud",
+      "energetic"
+    ]
+  },
+  {
+    "id": "serene",
+    "group": "mood",
+    "forms": [
+      "serene",
+      "serenity",
+      "placid"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.8,
+        "tolerance": 0.1,
+        "strength": 0.6
+      },
+      "contrast": {
+        "ideal": 0.4,
+        "tolerance": 0.15,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.05,
+        "tolerance": 0.03,
+        "strength": 0.7
+      },
+      "temperature": {
+        "ideal": -0.2,
+        "tolerance": 0.3,
+        "strength": 0.4
+      },
+      "spread": {
+        "ideal": 0.25,
+        "tolerance": 0.15,
+        "strength": 0.5
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "loud",
+    "group": "mood",
+    "forms": [
+      "loud",
+      "vibrant",
+      "flashy",
+      "garish"
+    ],
+    "axes": {
+      "contrast": {
+        "ideal": 0.75,
+        "tolerance": 0.12,
+        "strength": 0.7
+      },
+      "chroma": {
+        "ideal": 0.17,
+        "tolerance": 0.04,
+        "strength": 0.9
+      },
+      "spread": {
+        "ideal": 0.6,
+        "tolerance": 0.2,
+        "strength": 0.5
+      },
+      "neutral": {
+        "ideal": 0.1,
+        "tolerance": 0.1,
+        "strength": 0.5
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": [
+      "calm",
+      "quiet"
+    ]
+  },
+  {
+    "id": "bold",
+    "group": "mood",
+    "forms": [
+      "bold",
+      "strong",
+      "striking",
+      "daring"
+    ],
+    "axes": {
+      "contrast": {
+        "ideal": 0.75,
+        "tolerance": 0.12,
+        "strength": 0.8
+      },
+      "chroma": {
+        "ideal": 0.15,
+        "tolerance": 0.04,
+        "strength": 0.8
+      },
+      "spread": {
+        "ideal": 0.45,
+        "tolerance": 0.2,
+        "strength": 0.3
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "energetic",
+    "group": "mood",
+    "forms": [
+      "energetic",
+      "dynamic",
+      "lively",
+      "vigorous"
+    ],
+    "axes": {
+      "contrast": {
+        "ideal": 0.7,
+        "tolerance": 0.12,
+        "strength": 0.6
+      },
+      "chroma": {
+        "ideal": 0.18,
+        "tolerance": 0.04,
+        "strength": 0.8
+      },
+      "temperature": {
+        "ideal": 0.4,
+        "tolerance": 0.3,
+        "strength": 0.5
+      },
+      "spread": {
+        "ideal": 0.55,
+        "tolerance": 0.2,
+        "strength": 0.4
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": [
+      "calm",
+      "quiet"
+    ]
+  },
+  {
+    "id": "playful",
+    "group": "mood",
+    "forms": [
+      "playful",
+      "fun",
+      "whimsical",
+      "cheerful"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.72,
+        "tolerance": 0.1,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.15,
+        "tolerance": 0.04,
+        "strength": 0.8
+      },
+      "spread": {
+        "ideal": 0.7,
+        "tolerance": 0.2,
+        "strength": 0.7
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": [
+      "minimal"
+    ]
+  },
+  {
+    "id": "premium",
+    "group": "mood",
+    "forms": [
+      "premium",
+      "upscale",
+      "high end",
+      "exclusive"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.35,
+        "tolerance": 0.15,
+        "strength": 0.6
+      },
+      "contrast": {
+        "ideal": 0.65,
+        "tolerance": 0.15,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.06,
+        "tolerance": 0.04,
+        "strength": 0.6
+      },
+      "spread": {
+        "ideal": 0.2,
+        "tolerance": 0.15,
+        "strength": 0.6
+      },
+      "neutral": {
+        "ideal": 0.5,
+        "tolerance": 0.2,
+        "strength": 0.5
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "luxury",
+    "group": "mood",
+    "forms": [
+      "luxury",
+      "luxurious",
+      "lavish",
+      "opulent"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.3,
+        "tolerance": 0.15,
+        "strength": 0.6
+      },
+      "contrast": {
+        "ideal": 0.7,
+        "tolerance": 0.15,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.06,
+        "tolerance": 0.04,
+        "strength": 0.6
+      },
+      "spread": {
+        "ideal": 0.15,
+        "tolerance": 0.15,
+        "strength": 0.6
+      },
+      "neutral": {
+        "ideal": 0.5,
+        "tolerance": 0.2,
+        "strength": 0.5
+      }
+    },
+    "hues": [
+      {
+        "from": 80.0,
+        "to": 95.0,
+        "weight": 0.4
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "elegant",
+    "group": "mood",
+    "forms": [
+      "elegant",
+      "elegance",
+      "refined",
+      "graceful",
+      "sophisticated"
+    ],
+    "axes": {
+      "contrast": {
+        "ideal": 0.6,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.05,
+        "tolerance": 0.03,
+        "strength": 0.7
+      },
+      "spread": {
+        "ideal": 0.2,
+        "tolerance": 0.15,
+        "strength": 0.6
+      },
+      "neutral": {
+        "ideal": 0.4,
+        "tolerance": 0.2,
+        "strength": 0.4
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "minimal",
+    "group": "mood",
+    "forms": [
+      "minimal",
+      "minimalist",
+      "minimalism",
+      "simple",
+      "clean",
+      "sparse"
+    ],
+    "axes": {
+      "chroma": {
+        "ideal": 0.04,
+        "tolerance": 0.03,
+        "strength": 0.6
+      },
+      "spread": {
+        "ideal": 0.15,
+        "tolerance": 0.1,
+        "strength": 0.7
+      },
+      "neutral": {
+        "ideal": 0.7,
+        "tolerance": 0.15,
+        "strength": 0.8
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": [
+      "playful"
+    ]
+  },
+  {
+    "id": "clinical",
+    "group": "mood",
+    "forms": [
+      "clinical",
+      "clinic",
+      "sterile",
+      "hygienic"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.85,
+        "tolerance": 0.08,
+        "strength": 0.7
+      },
+      "chroma": {
+        "ideal": 0.05,
+        "tolerance": 0.03,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": -0.5,
+        "tolerance": 0.25,
+        "strength": 0.6
+      },
+      "spread": {
+        "ideal": 0.15,
+        "tolerance": 0.1,
+        "strength": 0.5
+      },
+      "neutral": {
+        "ideal": 0.6,
+        "tolerance": 0.2,
+        "strength": 0.6
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "warm",
+    "group": "mood",
+    "forms": [
+      "warm",
+      "warmth",
+      "cozy",
+      "cosy"
+    ],
+    "axes": {
+      "temperature": {
+        "ideal": 0.6,
+        "tolerance": 0.25,
+        "strength": 0.9
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": [
+      "cool"
+    ]
+  },
+  {
+    "id": "cool",
+    "group": "mood",
+    "forms": [
+      "cool",
+      "cold",
+      "icy",
+      "chilly"
+    ],
+    "axes": {
+      "temperature": {
+        "ideal": -0.6,
+        "tolerance": 0.25,
+        "strength": 0.9
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": [
+      "warm"
+    ]
+  },
+  {
+    "id": "earthy",
+    "group": "mood",
+    "forms": [
+      "earthy",
+      "earth tones",
+      "rustic",
+      "grounded"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.55,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.07,
+        "tolerance": 0.03,
+        "strength": 0.7
+      },
+      "temperature": {
+        "ideal": 0.4,
+        "tolerance": 0.25,
+        "strength": 0.6
+      }
+    },
+    "hues": [
+      {
+        "from": 40.0,
+        "to": 110.0,
+        "weight": 0.8
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "natural",
+    "group": "mood",
+    "forms": [
+      "natural",
+      "nature",
+      "raw",
+      "wholesome"
+    ],
+    "axes": {
+      "chroma": {
+        "ideal": 0.07,
+        "tolerance": 0.03,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": 0.2,
+        "tolerance": 0.3,
+        "strength": 0.4
+      }
+    },
+    "hues": [
+      {
+        "from": 60.0,
+        "to": 160.0,
+        "weight": 0.7
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "fresh",
+    "group": "mood",
+    "forms": [
+      "fresh",
+      "freshness",
+      "crisp",
+      "zesty",
+      "breezy"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.8,
+        "tolerance": 0.1,
+        "strength": 0.6
+      },
+      "chroma": {
+        "ideal": 0.1,
+        "tolerance": 0.04,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": -0.1,
+        "tolerance": 0.3,
+        "strength": 0.4
+      }
+    },
+    "hues": [
+      {
+        "from": 100.0,
+        "to": 200.0,
+        "weight": 0.6
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "soft",
+    "group": "mood",
+    "forms": [
+      "soft",
+      "softness",
+      "gentle",
+      "delicate",
+      "tender"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.82,
+        "tolerance": 0.08,
+        "strength": 0.6
+      },
+      "contrast": {
+        "ideal": 0.3,
+        "tolerance": 0.1,
+        "strength": 0.8
+      },
+      "chroma": {
+        "ideal": 0.05,
+        "tolerance": 0.03,
+        "strength": 0.6
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "moody",
+    "group": "mood",
+    "forms": [
+      "moody",
+      "brooding",
+      "atmospheric",
+      "gloomy"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.28,
+        "tolerance": 0.1,
+        "strength": 0.8
+      },
+      "contrast": {
+        "ideal": 0.5,
+        "tolerance": 0.15,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.06,
+        "tolerance": 0.03,
+        "strength": 0.5
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": [
+      "airy"
+    ]
+  },
+  {
+    "id": "airy",
+    "group": "mood",
+    "forms": [
+      "airy",
+      "open",
+      "spacious",
+      "weightless"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.86,
+        "tolerance": 0.06,
+        "strength": 0.8
+      },
+      "contrast": {
+        "ideal": 0.35,
+        "tolerance": 0.12,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.05,
+        "tolerance": 0.03,
+        "strength": 0.5
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": [
+      "moody"
+    ]
+  },
+  {
+    "id": "trustworthy",
+    "group": "mood",
+    "forms": [
+      "trustworthy",
+      "trust",
+      "trusted",
+      "reliable",
+      "dependable"
+    ],
+    "axes": {
+      "contrast": {
+        "ideal": 0.65,
+        "tolerance": 0.15,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.09,
+        "tolerance": 0.04,
+        "strength": 0.5
+      },
+      "spread": {
+        "ideal": 0.25,
+        "tolerance": 0.15,
+        "strength": 0.4
+      }
+    },
+    "hues": [
+      {
+        "from": 220.0,
+        "to": 270.0,
+        "weight": 0.6
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "friendly",
+    "group": "mood",
+    "forms": [
+      "friendly",
+      "welcoming",
+      "approachable",
+      "inviting"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.75,
+        "tolerance": 0.1,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.12,
+        "tolerance": 0.04,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": 0.3,
+        "tolerance": 0.3,
+        "strength": 0.5
+      },
+      "spread": {
+        "ideal": 0.45,
+        "tolerance": 0.2,
+        "strength": 0.3
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "serious",
+    "group": "mood",
+    "forms": [
+      "serious",
+      "formal",
+      "sober",
+      "earnest"
+    ],
+    "axes": {
+      "contrast": {
+        "ideal": 0.7,
+        "tolerance": 0.12,
+        "strength": 0.6
+      },
+      "chroma": {
+        "ideal": 0.06,
+        "tolerance": 0.03,
+        "strength": 0.6
+      },
+      "spread": {
+        "ideal": 0.2,
+        "tolerance": 0.15,
+        "strength": 0.6
+      },
+      "neutral": {
+        "ideal": 0.55,
+        "tolerance": 0.2,
+        "strength": 0.6
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "edgy",
+    "group": "mood",
+    "forms": [
+      "edgy",
+      "gritty",
+      "rebellious",
+      "punk"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.25,
+        "tolerance": 0.12,
+        "strength": 0.6
+      },
+      "contrast": {
+        "ideal": 0.85,
+        "tolerance": 0.1,
+        "strength": 0.7
+      },
+      "chroma": {
+        "ideal": 0.15,
+        "tolerance": 0.05,
+        "strength": 0.5
+      },
+      "spread": {
+        "ideal": 0.3,
+        "tolerance": 0.15,
+        "strength": 0.4
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "romantic",
+    "group": "mood",
+    "forms": [
+      "romantic",
+      "romance",
+      "dreamy",
+      "sensual"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.78,
+        "tolerance": 0.1,
+        "strength": 0.5
+      },
+      "contrast": {
+        "ideal": 0.4,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.08,
+        "tolerance": 0.04,
+        "strength": 0.5
+      },
+      "temperature": {
+        "ideal": 0.3,
+        "tolerance": 0.3,
+        "strength": 0.4
+      }
+    },
+    "hues": [
+      {
+        "from": 330.0,
+        "to": 40.0,
+        "weight": 0.7
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "mysterious",
+    "group": "mood",
+    "forms": [
+      "mysterious",
+      "mystery",
+      "mystical",
+      "enigmatic"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.25,
+        "tolerance": 0.1,
+        "strength": 0.7
+      },
+      "contrast": {
+        "ideal": 0.45,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.07,
+        "tolerance": 0.04,
+        "strength": 0.4
+      }
+    },
+    "hues": [
+      {
+        "from": 270.0,
+        "to": 330.0,
+        "weight": 0.6
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "nostalgic",
+    "group": "mood",
+    "forms": [
+      "nostalgic",
+      "nostalgia",
+      "wistful",
+      "sentimental"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.7,
+        "tolerance": 0.1,
+        "strength": 0.4
+      },
+      "contrast": {
+        "ideal": 0.45,
+        "tolerance": 0.15,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.07,
+        "tolerance": 0.03,
+        "strength": 0.7
+      },
+      "temperature": {
+        "ideal": 0.3,
+        "tolerance": 0.25,
+        "strength": 0.5
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "futuristic",
+    "group": "mood",
+    "forms": [
+      "futuristic",
+      "future",
+      "sci fi",
+      "cyberpunk"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.25,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "contrast": {
+        "ideal": 0.8,
+        "tolerance": 0.12,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": -0.4,
+        "tolerance": 0.3,
+        "strength": 0.5
+      }
+    },
+    "hues": [
+      {
+        "from": 200.0,
+        "to": 300.0,
+        "weight": 0.6
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "youthful",
+    "group": "audience",
+    "forms": [
+      "youthful",
+      "teen",
+      "teenager",
+      "teenagers",
+      "young",
+      "gen z",
+      "youth"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.72,
+        "tolerance": 0.1,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.14,
+        "tolerance": 0.04,
+        "strength": 0.7
+      },
+      "spread": {
+        "ideal": 0.6,
+        "tolerance": 0.2,
+        "strength": 0.6
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "kids",
+    "group": "audience",
+    "forms": [
+      "kids",
+      "kid",
+      "children",
+      "child",
+      "toddlers"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.75,
+        "tolerance": 0.1,
+        "strength": 0.5
+      },
+      "contrast": {
+        "ideal": 0.65,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.16,
+        "tolerance": 0.04,
+        "strength": 0.8
+      },
+      "spread": {
+        "ideal": 0.8,
+        "tolerance": 0.15,
+        "strength": 0.7
+      },
+      "neutral": {
+        "ideal": 0.1,
+        "tolerance": 0.1,
+        "strength": 0.5
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "mature",
+    "group": "audience",
+    "forms": [
+      "mature",
+      "adult",
+      "grown up",
+      "seasoned"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.45,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.06,
+        "tolerance": 0.03,
+        "strength": 0.6
+      },
+      "spread": {
+        "ideal": 0.2,
+        "tolerance": 0.15,
+        "strength": 0.5
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "professional",
+    "group": "audience",
+    "forms": [
+      "professional",
+      "corporate",
+      "business",
+      "businesslike"
+    ],
+    "axes": {
+      "contrast": {
+        "ideal": 0.7,
+        "tolerance": 0.12,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.07,
+        "tolerance": 0.03,
+        "strength": 0.5
+      },
+      "spread": {
+        "ideal": 0.2,
+        "tolerance": 0.15,
+        "strength": 0.5
+      },
+      "neutral": {
+        "ideal": 0.5,
+        "tolerance": 0.2,
+        "strength": 0.5
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "dawn",
+    "group": "light",
+    "forms": [
+      "dawn",
+      "sunrise",
+      "daybreak",
+      "morning"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.78,
+        "tolerance": 0.1,
+        "strength": 0.6
+      },
+      "contrast": {
+        "ideal": 0.4,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.07,
+        "tolerance": 0.03,
+        "strength": 0.5
+      },
+      "temperature": {
+        "ideal": 0.4,
+        "tolerance": 0.25,
+        "strength": 0.6
+      }
+    },
+    "hues": [
+      {
+        "from": 20.0,
+        "to": 80.0,
+        "weight": 0.6
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "noon",
+    "group": "light",
+    "forms": [
+      "noon",
+      "midday",
+      "daylight",
+      "high noon"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.75,
+        "tolerance": 0.1,
+        "strength": 0.4
+      },
+      "contrast": {
+        "ideal": 0.8,
+        "tolerance": 0.1,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": 0.2,
+        "tolerance": 0.3,
+        "strength": 0.3
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "dusk",
+    "group": "light",
+    "forms": [
+      "dusk",
+      "sunset",
+      "twilight",
+      "evening"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.45,
+        "tolerance": 0.12,
+        "strength": 0.6
+      },
+      "chroma": {
+        "ideal": 0.09,
+        "tolerance": 0.04,
+        "strength": 0.5
+      },
+      "temperature": {
+        "ideal": 0.1,
+        "tolerance": 0.3,
+        "strength": 0.3
+      }
+    },
+    "hues": [
+      {
+        "from": 280.0,
+        "to": 40.0,
+        "weight": 0.7
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "night",
+    "group": "light",
+    "forms": [
+      "night",
+      "nighttime",
+      "midnight",
+      "nocturnal"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.2,
+        "tolerance": 0.08,
+        "strength": 0.8
+      },
+      "contrast": {
+        "ideal": 0.55,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "temperature": {
+        "ideal": -0.4,
+        "tolerance": 0.3,
+        "strength": 0.5
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "spring",
+    "group": "season",
+    "forms": [
+      "spring",
+      "springtime",
+      "vernal",
+      "blossom"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.8,
+        "tolerance": 0.1,
+        "strength": 0.6
+      },
+      "chroma": {
+        "ideal": 0.1,
+        "tolerance": 0.04,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": 0.1,
+        "tolerance": 0.3,
+        "strength": 0.3
+      },
+      "spread": {
+        "ideal": 0.5,
+        "tolerance": 0.2,
+        "strength": 0.4
+      }
+    },
+    "hues": [
+      {
+        "from": 90.0,
+        "to": 170.0,
+        "weight": 0.6
+      },
+      {
+        "from": 330.0,
+        "to": 30.0,
+        "weight": 0.4
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "summer",
+    "group": "season",
+    "forms": [
+      "summer",
+      "summery",
+      "summertime",
+      "sunny"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.7,
+        "tolerance": 0.12,
+        "strength": 0.4
+      },
+      "contrast": {
+        "ideal": 0.7,
+        "tolerance": 0.15,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.15,
+        "tolerance": 0.04,
+        "strength": 0.7
+      },
+      "temperature": {
+        "ideal": 0.3,
+        "tolerance": 0.3,
+        "strength": 0.4
+      },
+      "spread": {
+        "ideal": 0.6,
+        "tolerance": 0.2,
+        "strength": 0.5
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "autumn",
+    "group": "season",
+    "forms": [
+      "autumn",
+      "autumnal",
+      "fall",
+      "harvest"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.5,
+        "tolerance": 0.15,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.1,
+        "tolerance": 0.04,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": 0.6,
+        "tolerance": 0.25,
+        "strength": 0.8
+      }
+    },
+    "hues": [
+      {
+        "from": 30.0,
+        "to": 110.0,
+        "weight": 0.8
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "winter",
+    "group": "season",
+    "forms": [
+      "winter",
+      "wintry",
+      "frosty",
+      "snowy"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.75,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "contrast": {
+        "ideal": 0.7,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.04,
+        "tolerance": 0.03,
+        "strength": 0.7
+      },
+      "temperature": {
+        "ideal": -0.5,
+        "tolerance": 0.25,
+        "strength": 0.7
+      },
+      "neutral": {
+        "ideal": 0.5,
+        "tolerance": 0.2,
+        "strength": 0.5
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "linen",
+    "group": "material",
+    "forms": [
+      "linen",
+      "linens",
+      "flax",
+      "cotton"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.88,
+        "tolerance": 0.06,
+        "strength": 0.7
+      },
+      "contrast": {
+        "ideal": 0.3,
+        "tolerance": 0.12,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.02,
+        "tolerance": 0.02,
+        "strength": 0.7
+      },
+      "temperature": {
+        "ideal": 0.3,
+        "tolerance": 0.25,
+        "strength": 0.6
+      },
+      "neutral": {
+        "ideal": 0.7,
+        "tolerance": 0.2,
+        "strength": 0.6
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "paper",
+    "group": "material",
+    "forms": [
+      "paper",
+      "papery",
+      "parchment",
+      "newsprint"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.93,
+        "tolerance": 0.04,
+        "strength": 0.8
+      },
+      "chroma": {
+        "ideal": 0.02,
+        "tolerance": 0.02,
+        "strength": 0.7
+      },
+      "temperature": {
+        "ideal": 0.2,
+        "tolerance": 0.25,
+        "strength": 0.4
+      },
+      "neutral": {
+        "ideal": 0.8,
+        "tolerance": 0.15,
+        "strength": 0.6
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "stone",
+    "group": "material",
+    "forms": [
+      "stone",
+      "stones",
+      "pebble",
+      "granite"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.6,
+        "tolerance": 0.15,
+        "strength": 0.5
+      },
+      "contrast": {
+        "ideal": 0.4,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.02,
+        "tolerance": 0.02,
+        "strength": 0.8
+      },
+      "neutral": {
+        "ideal": 0.8,
+        "tolerance": 0.15,
+        "strength": 0.7
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "concrete",
+    "group": "material",
+    "forms": [
+      "concrete",
+      "cement",
+      "raw concrete"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.6,
+        "tolerance": 0.12,
+        "strength": 0.5
+      },
+      "contrast": {
+        "ideal": 0.35,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.01,
+        "tolerance": 0.01,
+        "strength": 0.8
+      },
+      "temperature": {
+        "ideal": -0.1,
+        "tolerance": 0.25,
+        "strength": 0.4
+      },
+      "neutral": {
+        "ideal": 0.9,
+        "tolerance": 0.1,
+        "strength": 0.7
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "marble",
+    "group": "material",
+    "forms": [
+      "marble",
+      "marbled",
+      "alabaster"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.9,
+        "tolerance": 0.06,
+        "strength": 0.7
+      },
+      "contrast": {
+        "ideal": 0.4,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.02,
+        "tolerance": 0.02,
+        "strength": 0.7
+      },
+      "neutral": {
+        "ideal": 0.8,
+        "tolerance": 0.15,
+        "strength": 0.7
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "wood",
+    "group": "material",
+    "forms": [
+      "wood",
+      "wooden",
+      "woody",
+      "timber",
+      "oak"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.5,
+        "tolerance": 0.15,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.08,
+        "tolerance": 0.03,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": 0.6,
+        "tolerance": 0.25,
+        "strength": 0.7
+      }
+    },
+    "hues": [
+      {
+        "from": 50.0,
+        "to": 80.0,
+        "weight": 0.8
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "terracotta",
+    "group": "material",
+    "forms": [
+      "terracotta",
+      "terra cotta",
+      "clay",
+      "ceramic"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.6,
+        "tolerance": 0.12,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.11,
+        "tolerance": 0.03,
+        "strength": 0.7
+      },
+      "temperature": {
+        "ideal": 0.7,
+        "tolerance": 0.2,
+        "strength": 0.6
+      }
+    },
+    "hues": [
+      {
+        "from": 35.0,
+        "to": 55.0,
+        "weight": 0.9
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "brass",
+    "group": "material",
+    "forms": [
+      "brass",
+      "gold",
+      "golden",
+      "gilded"
+    ],
+    "axes": {
+      "chroma": {
+        "ideal": 0.1,
+        "tolerance": 0.03,
+        "strength": 0.5
+      },
+      "temperature": {
+        "ideal": 0.5,
+        "tolerance": 0.25,
+        "strength": 0.5
+      }
+    },
+    "hues": [
+      {
+        "from": 80.0,
+        "to": 100.0,
+        "weight": 0.8
+      }
+    ],
+    "accent": true,
+    "opposes": []
+  },
+  {
+    "id": "copper",
+    "group": "material",
+    "forms": [
+      "copper",
+      "coppery",
+      "bronze"
+    ],
+    "axes": {
+      "chroma": {
+        "ideal": 0.11,
+        "tolerance": 0.03,
+        "strength": 0.5
+      },
+      "temperature": {
+        "ideal": 0.6,
+        "tolerance": 0.25,
+        "strength": 0.5
+      }
+    },
+    "hues": [
+      {
+        "from": 45.0,
+        "to": 60.0,
+        "weight": 0.8
+      }
+    ],
+    "accent": true,
+    "opposes": []
+  },
+  {
+    "id": "velvet",
+    "group": "material",
+    "forms": [
+      "velvet",
+      "velvety",
+      "plush",
+      "satin"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.3,
+        "tolerance": 0.1,
+        "strength": 0.7
+      },
+      "chroma": {
+        "ideal": 0.12,
+        "tolerance": 0.04,
+        "strength": 0.6
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "denim",
+    "group": "material",
+    "forms": [
+      "denim",
+      "jeans",
+      "chambray"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.45,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.08,
+        "tolerance": 0.03,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": -0.4,
+        "tolerance": 0.25,
+        "strength": 0.5
+      }
+    },
+    "hues": [
+      {
+        "from": 245.0,
+        "to": 265.0,
+        "weight": 0.9
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "patina",
+    "group": "material",
+    "forms": [
+      "patina",
+      "verdigris",
+      "weathered",
+      "aged"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.55,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.07,
+        "tolerance": 0.03,
+        "strength": 0.6
+      }
+    },
+    "hues": [
+      {
+        "from": 170.0,
+        "to": 200.0,
+        "weight": 0.9
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "mediterranean",
+    "group": "place",
+    "forms": [
+      "mediterranean",
+      "greek",
+      "italian",
+      "riviera"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.8,
+        "tolerance": 0.1,
+        "strength": 0.5
+      },
+      "contrast": {
+        "ideal": 0.6,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.12,
+        "tolerance": 0.04,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": 0.3,
+        "tolerance": 0.3,
+        "strength": 0.4
+      }
+    },
+    "hues": [
+      {
+        "from": 230.0,
+        "to": 260.0,
+        "weight": 0.7
+      },
+      {
+        "from": 40.0,
+        "to": 100.0,
+        "weight": 0.6
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "nordic",
+    "group": "place",
+    "forms": [
+      "nordic",
+      "scandinavian",
+      "scandi"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.82,
+        "tolerance": 0.08,
+        "strength": 0.6
+      },
+      "chroma": {
+        "ideal": 0.03,
+        "tolerance": 0.02,
+        "strength": 0.7
+      },
+      "temperature": {
+        "ideal": -0.3,
+        "tolerance": 0.25,
+        "strength": 0.5
+      },
+      "spread": {
+        "ideal": 0.2,
+        "tolerance": 0.15,
+        "strength": 0.5
+      },
+      "neutral": {
+        "ideal": 0.6,
+        "tolerance": 0.2,
+        "strength": 0.6
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "desert",
+    "group": "place",
+    "forms": [
+      "desert",
+      "deserts",
+      "dunes",
+      "arid",
+      "sandy"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.75,
+        "tolerance": 0.1,
+        "strength": 0.5
+      },
+      "contrast": {
+        "ideal": 0.4,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.07,
+        "tolerance": 0.03,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": 0.7,
+        "tolerance": 0.2,
+        "strength": 0.7
+      }
+    },
+    "hues": [
+      {
+        "from": 50.0,
+        "to": 90.0,
+        "weight": 0.8
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "tropical",
+    "group": "place",
+    "forms": [
+      "tropical",
+      "tropics",
+      "jungle",
+      "caribbean"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.7,
+        "tolerance": 0.12,
+        "strength": 0.3
+      },
+      "chroma": {
+        "ideal": 0.17,
+        "tolerance": 0.04,
+        "strength": 0.8
+      },
+      "temperature": {
+        "ideal": 0.3,
+        "tolerance": 0.3,
+        "strength": 0.4
+      },
+      "spread": {
+        "ideal": 0.7,
+        "tolerance": 0.2,
+        "strength": 0.6
+      }
+    },
+    "hues": [
+      {
+        "from": 100.0,
+        "to": 200.0,
+        "weight": 0.6
+      },
+      {
+        "from": 330.0,
+        "to": 60.0,
+        "weight": 0.5
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "alpine",
+    "group": "place",
+    "forms": [
+      "alpine",
+      "glacier",
+      "glacial"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.85,
+        "tolerance": 0.08,
+        "strength": 0.6
+      },
+      "chroma": {
+        "ideal": 0.05,
+        "tolerance": 0.03,
+        "strength": 0.5
+      },
+      "temperature": {
+        "ideal": -0.4,
+        "tolerance": 0.25,
+        "strength": 0.6
+      }
+    },
+    "hues": [
+      {
+        "from": 140.0,
+        "to": 260.0,
+        "weight": 0.6
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "coastal",
+    "group": "place",
+    "forms": [
+      "coastal",
+      "coast",
+      "seaside",
+      "beach",
+      "nautical"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.82,
+        "tolerance": 0.08,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.07,
+        "tolerance": 0.03,
+        "strength": 0.5
+      },
+      "temperature": {
+        "ideal": -0.2,
+        "tolerance": 0.3,
+        "strength": 0.4
+      }
+    },
+    "hues": [
+      {
+        "from": 190.0,
+        "to": 250.0,
+        "weight": 0.7
+      },
+      {
+        "from": 70.0,
+        "to": 95.0,
+        "weight": 0.4
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "urban",
+    "group": "place",
+    "forms": [
+      "urban",
+      "city",
+      "metropolitan",
+      "street"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.45,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "contrast": {
+        "ideal": 0.7,
+        "tolerance": 0.15,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.05,
+        "tolerance": 0.03,
+        "strength": 0.5
+      },
+      "neutral": {
+        "ideal": 0.6,
+        "tolerance": 0.2,
+        "strength": 0.6
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "bauhaus",
+    "group": "era",
+    "forms": [
+      "bauhaus"
+    ],
+    "axes": {
+      "contrast": {
+        "ideal": 0.8,
+        "tolerance": 0.1,
+        "strength": 0.7
+      },
+      "chroma": {
+        "ideal": 0.15,
+        "tolerance": 0.04,
+        "strength": 0.7
+      },
+      "spread": {
+        "ideal": 0.8,
+        "tolerance": 0.15,
+        "strength": 0.7
+      }
+    },
+    "hues": [
+      {
+        "from": 20.0,
+        "to": 35.0,
+        "weight": 0.8
+      },
+      {
+        "from": 95.0,
+        "to": 110.0,
+        "weight": 0.8
+      },
+      {
+        "from": 255.0,
+        "to": 270.0,
+        "weight": 0.8
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "swiss-modern",
+    "group": "era",
+    "forms": [
+      "swiss modern",
+      "swiss style",
+      "swiss design",
+      "international style"
+    ],
+    "axes": {
+      "contrast": {
+        "ideal": 0.85,
+        "tolerance": 0.1,
+        "strength": 0.7
+      },
+      "spread": {
+        "ideal": 0.1,
+        "tolerance": 0.1,
+        "strength": 0.6
+      },
+      "neutral": {
+        "ideal": 0.7,
+        "tolerance": 0.15,
+        "strength": 0.7
+      }
+    },
+    "hues": [
+      {
+        "from": 20.0,
+        "to": 35.0,
+        "weight": 0.9
+      }
+    ],
+    "accent": true,
+    "opposes": []
+  },
+  {
+    "id": "art-deco",
+    "group": "era",
+    "forms": [
+      "art deco",
+      "deco",
+      "gatsby",
+      "roaring twenties"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.3,
+        "tolerance": 0.12,
+        "strength": 0.6
+      },
+      "contrast": {
+        "ideal": 0.7,
+        "tolerance": 0.12,
+        "strength": 0.5
+      },
+      "neutral": {
+        "ideal": 0.4,
+        "tolerance": 0.2,
+        "strength": 0.4
+      }
+    },
+    "hues": [
+      {
+        "from": 80.0,
+        "to": 95.0,
+        "weight": 0.8
+      }
+    ],
+    "accent": true,
+    "opposes": []
+  },
+  {
+    "id": "mid-century",
+    "group": "era",
+    "forms": [
+      "mid century",
+      "midcentury",
+      "mid century modern",
+      "fifties"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.6,
+        "tolerance": 0.15,
+        "strength": 0.3
+      },
+      "chroma": {
+        "ideal": 0.1,
+        "tolerance": 0.04,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": 0.4,
+        "tolerance": 0.25,
+        "strength": 0.5
+      },
+      "spread": {
+        "ideal": 0.55,
+        "tolerance": 0.2,
+        "strength": 0.5
+      }
+    },
+    "hues": [
+      {
+        "from": 40.0,
+        "to": 110.0,
+        "weight": 0.7
+      },
+      {
+        "from": 180.0,
+        "to": 210.0,
+        "weight": 0.6
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "seventies",
+    "group": "era",
+    "forms": [
+      "seventies",
+      "70s",
+      "1970s",
+      "disco",
+      "groovy"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.55,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.1,
+        "tolerance": 0.04,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": 0.6,
+        "tolerance": 0.25,
+        "strength": 0.7
+      }
+    },
+    "hues": [
+      {
+        "from": 40.0,
+        "to": 110.0,
+        "weight": 0.9
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "memphis",
+    "group": "era",
+    "forms": [
+      "memphis",
+      "memphis design",
+      "eighties",
+      "80s"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.75,
+        "tolerance": 0.1,
+        "strength": 0.5
+      },
+      "contrast": {
+        "ideal": 0.7,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.17,
+        "tolerance": 0.04,
+        "strength": 0.8
+      },
+      "spread": {
+        "ideal": 0.9,
+        "tolerance": 0.1,
+        "strength": 0.8
+      }
+    },
+    "hues": [],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "retro",
+    "group": "era",
+    "forms": [
+      "retro",
+      "vintage",
+      "throwback",
+      "old school"
+    ],
+    "axes": {
+      "chroma": {
+        "ideal": 0.12,
+        "tolerance": 0.04,
+        "strength": 0.5
+      },
+      "temperature": {
+        "ideal": 0.4,
+        "tolerance": 0.25,
+        "strength": 0.5
+      },
+      "spread": {
+        "ideal": 0.5,
+        "tolerance": 0.2,
+        "strength": 0.4
+      }
+    },
+    "hues": [
+      {
+        "from": 40.0,
+        "to": 110.0,
+        "weight": 0.6
+      },
+      {
+        "from": 180.0,
+        "to": 210.0,
+        "weight": 0.5
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  },
+  {
+    "id": "mountain",
+    "group": "place",
+    "forms": [
+      "mountain",
+      "mountains",
+      "mount",
+      "peak",
+      "summit"
+    ],
+    "axes": {
+      "key": {
+        "ideal": 0.65,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.06,
+        "tolerance": 0.03,
+        "strength": 0.5
+      },
+      "temperature": {
+        "ideal": -0.3,
+        "tolerance": 0.3,
+        "strength": 0.5
+      }
+    },
+    "hues": [
+      {
+        "from": 200.0,
+        "to": 280.0,
+        "weight": 0.6
+      }
+    ],
+    "accent": false,
+    "opposes": []
+  }
+]

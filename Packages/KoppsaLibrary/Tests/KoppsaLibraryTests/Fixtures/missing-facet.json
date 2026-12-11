@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "kp-0003",
+  "name": "Missing facet",
+  "tones": [
+    { "oklch": [0.9600, 0.0150, 85.00], "weight": 0.50 },
+    { "oklch": [0.5200, 0.1100, 50.00], "weight": 0.30 },
+    { "oklch": [0.2400, 0.0300, 55.00], "weight": 0.20 }
+  ],
+  "tags": {
+    "mood": ["warm", "earthy"],
+    "light": [],
+    "season": ["autumn"],
+    "material": [],
+    "place": [],
+    "era": [],
+    "industry": []
+  },
+  "lens": {},
+  "source": { "kind": "original", "note": "" },
+  "curator": "visar",
+  "added": "2026-12-07",
+  "revision": 1
+}

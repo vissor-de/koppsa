@@ -1,0 +1,145 @@
+{
+  "hueSectors": [
+    {
+      "from": 0.0,
+      "to": 30.0,
+      "deep": "oxblood",
+      "vivid": "crimson",
+      "muted": "rosewood",
+      "pale": "blush"
+    },
+    {
+      "from": 30.0,
+      "to": 60.0,
+      "deep": "rust",
+      "vivid": "vermilion",
+      "muted": "terracotta",
+      "pale": "peach"
+    },
+    {
+      "from": 60.0,
+      "to": 90.0,
+      "deep": "umber",
+      "vivid": "amber",
+      "muted": "ochre",
+      "pale": "sand"
+    },
+    {
+      "from": 90.0,
+      "to": 120.0,
+      "deep": "olive",
+      "vivid": "lemon",
+      "muted": "mustard",
+      "pale": "cream"
+    },
+    {
+      "from": 120.0,
+      "to": 150.0,
+      "deep": "moss",
+      "vivid": "lime",
+      "muted": "sage",
+      "pale": "pistachio"
+    },
+    {
+      "from": 150.0,
+      "to": 180.0,
+      "deep": "forest",
+      "vivid": "emerald",
+      "muted": "eucalyptus",
+      "pale": "mint"
+    },
+    {
+      "from": 180.0,
+      "to": 210.0,
+      "deep": "petrol",
+      "vivid": "teal",
+      "muted": "verdigris",
+      "pale": "seafoam"
+    },
+    {
+      "from": 210.0,
+      "to": 240.0,
+      "deep": "marine",
+      "vivid": "azure",
+      "muted": "slate",
+      "pale": "ice"
+    },
+    {
+      "from": 240.0,
+      "to": 270.0,
+      "deep": "ink",
+      "vivid": "cobalt",
+      "muted": "denim",
+      "pale": "powder"
+    },
+    {
+      "from": 270.0,
+      "to": 300.0,
+      "deep": "indigo",
+      "vivid": "violet",
+      "muted": "heather",
+      "pale": "lavender"
+    },
+    {
+      "from": 300.0,
+      "to": 330.0,
+      "deep": "aubergine",
+      "vivid": "orchid",
+      "muted": "mauve",
+      "pale": "lilac"
+    },
+    {
+      "from": 330.0,
+      "to": 360.0,
+      "deep": "plum",
+      "vivid": "fuchsia",
+      "muted": "dusty rose",
+      "pale": "petal"
+    }
+  ],
+  "lightnessNames": [
+    {
+      "name": "charcoal",
+      "from": 0.0,
+      "to": 0.3
+    },
+    {
+      "name": "stone",
+      "from": 0.3,
+      "to": 0.6
+    },
+    {
+      "name": "fog",
+      "from": 0.6,
+      "to": 0.85
+    },
+    {
+      "name": "paper",
+      "from": 0.85,
+      "to": 1.0
+    }
+  ],
+  "modifiers": {
+    "key": {
+      "higher": "airy",
+      "lower": "deep"
+    },
+    "contrast": {
+      "higher": "sharp",
+      "lower": "soft"
+    },
+    "chroma": {
+      "higher": "vivid",
+      "lower": "hushed"
+    },
+    "temperature": {
+      "higher": "sunlit",
+      "lower": "cool"
+    },
+    "spread": {
+      "higher": "eclectic",
+      "lower": "tonal"
+    }
+  },
+  "fallbackModifier": "classic"
+}

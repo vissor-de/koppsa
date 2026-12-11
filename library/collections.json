@@ -1,0 +1,9 @@
+[
+  {
+    "id": "starting-points",
+    "title": "Starting points",
+    "description": "Eleven palettes that show the range of the library.",
+    "palettes": ["kp-0001", "kp-0002", "kp-0003", "kp-0004", "kp-0005", "kp-0006", "kp-0007", "kp-0008", "kp-0009", "kp-0010", "kp-0011"],
+    "cover": "kp-0001"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "kp-0010",
+  "name": "Blush clay",
+  "tones": [
+    { "oklch": [0.9578, 0.0118, 51.32], "weight": 0.20 },
+    { "oklch": [0.8553, 0.0481, 42.69], "weight": 0.20 },
+    { "oklch": [0.7004, 0.0887, 37.10], "weight": 0.20 },
+    { "oklch": [0.4991, 0.0878, 32.64], "weight": 0.20 },
+    { "oklch": [0.2459, 0.0315, 32.43], "weight": 0.20 }
+  ],
+  "tags": {
+    "mood": ["elegant", "warm"],
+    "light": [],
+    "season": ["autumn"],
+    "material": ["patina"],
+    "place": [],
+    "era": ["seventies"],
+    "audience": ["mature"],
+    "industry": []
+  },
+  "lens": {},
+  "source": { "kind": "original", "note": "" },
+  "curator": "visar",
+  "added": "2026-12-07",
+  "revision": 1
+}

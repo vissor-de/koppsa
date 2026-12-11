@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "kp-0004",
+  "name": "Velvet night",
+  "tones": [
+    { "oklch": [0.9337, 0.0125, 337.53], "weight": 0.20 },
+    { "oklch": [0.7097, 0.0730, 349.73], "weight": 0.20 },
+    { "oklch": [0.4761, 0.1101, 352.84], "weight": 0.20 },
+    { "oklch": [0.3113, 0.0753, 343.85], "weight": 0.20 },
+    { "oklch": [0.1900, 0.0287, 329.53], "weight": 0.20 }
+  ],
+  "tags": {
+    "mood": ["earthy", "natural", "warm"],
+    "light": ["dusk"],
+    "season": ["autumn"],
+    "material": ["patina"],
+    "place": ["urban"],
+    "era": [],
+    "audience": [],
+    "industry": []
+  },
+  "lens": {},
+  "source": { "kind": "original", "note": "" },
+  "curator": "visar",
+  "added": "2026-12-07",
+  "revision": 1
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "kp-0001",
+  "name": "Nordic morning",
+  "tones": [
+    { "oklch": [0.9659, 0.0025, 228.78], "weight": 0.20 },
+    { "oklch": [0.8707, 0.0120, 231.68], "weight": 0.20 },
+    { "oklch": [0.7035, 0.0277, 231.82], "weight": 0.20 },
+    { "oklch": [0.4935, 0.0355, 235.17], "weight": 0.20 },
+    { "oklch": [0.2762, 0.0220, 232.09], "weight": 0.20 }
+  ],
+  "tags": {
+    "mood": ["serious", "minimal"],
+    "light": [],
+    "season": [],
+    "material": [],
+    "place": ["urban"],
+    "era": [],
+    "audience": ["mature"],
+    "industry": []
+  },
+  "lens": {},
+  "source": { "kind": "original", "note": "" },
+  "curator": "visar",
+  "added": "2026-12-07",
+  "revision": 1
+}

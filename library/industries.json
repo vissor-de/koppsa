@@ -1,0 +1,1005 @@
+[
+  {
+    "id": "banking",
+    "forms": [
+      "banking",
+      "bank",
+      "finance",
+      "financial",
+      "investment"
+    ],
+    "conventionalHues": [
+      {
+        "from": 230.0,
+        "to": 270.0,
+        "weight": 0.9
+      },
+      {
+        "from": 150.0,
+        "to": 170.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "key": {
+        "ideal": 0.28,
+        "tolerance": 0.1,
+        "strength": 0.8
+      },
+      "contrast": {
+        "ideal": 0.6091,
+        "tolerance": 0.035,
+        "strength": 0.6
+      },
+      "chroma": {
+        "ideal": 0.0635,
+        "tolerance": 0.025,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": 0.2,
+        "tolerance": 0.3,
+        "strength": 0.4
+      },
+      "spread": {
+        "ideal": 0.2,
+        "tolerance": 0.15,
+        "strength": 0.6
+      },
+      "neutral": {
+        "ideal": 0.55,
+        "tolerance": 0.2,
+        "strength": 0.6
+      }
+    },
+    "summary": "dark blues, greens, serious"
+  },
+  {
+    "id": "fintech",
+    "forms": [
+      "fintech",
+      "payments",
+      "neobank",
+      "crypto"
+    ],
+    "conventionalHues": [
+      {
+        "from": 250.0,
+        "to": 300.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "key": {
+        "ideal": 0.28,
+        "tolerance": 0.1,
+        "strength": 0.8
+      },
+      "contrast": {
+        "ideal": 0.6538,
+        "tolerance": 0.02,
+        "strength": 0.8
+      },
+      "chroma": {
+        "ideal": 0.1154,
+        "tolerance": 0.04,
+        "strength": 0.64
+      },
+      "spread": {
+        "ideal": 0.45,
+        "tolerance": 0.2,
+        "strength": 0.3
+      }
+    },
+    "summary": "blue to violet, vivid accent, dark"
+  },
+  {
+    "id": "health",
+    "forms": [
+      "health",
+      "medical",
+      "healthcare",
+      "hospital",
+      "medicine"
+    ],
+    "conventionalHues": [
+      {
+        "from": 180.0,
+        "to": 250.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "key": {
+        "ideal": 0.8553,
+        "tolerance": 0.06,
+        "strength": 0.8
+      },
+      "contrast": {
+        "ideal": 0.35,
+        "tolerance": 0.12,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.05,
+        "tolerance": 0.03,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": -0.5,
+        "tolerance": 0.25,
+        "strength": 0.6
+      },
+      "spread": {
+        "ideal": 0.15,
+        "tolerance": 0.1,
+        "strength": 0.5
+      },
+      "neutral": {
+        "ideal": 0.6,
+        "tolerance": 0.2,
+        "strength": 0.6
+      }
+    },
+    "summary": "teal and blue, clinical, light"
+  },
+  {
+    "id": "dental",
+    "forms": [
+      "dental",
+      "dentist",
+      "dentistry",
+      "orthodontist"
+    ],
+    "conventionalHues": [
+      {
+        "from": 190.0,
+        "to": 240.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "key": {
+        "ideal": 0.85,
+        "tolerance": 0.08,
+        "strength": 0.7
+      },
+      "chroma": {
+        "ideal": 0.05,
+        "tolerance": 0.03,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": -0.5,
+        "tolerance": 0.25,
+        "strength": 0.6
+      },
+      "spread": {
+        "ideal": 0.15,
+        "tolerance": 0.1,
+        "strength": 0.5
+      },
+      "neutral": {
+        "ideal": 0.6,
+        "tolerance": 0.2,
+        "strength": 0.6
+      }
+    },
+    "summary": "teal, white, clinical"
+  },
+  {
+    "id": "wellness",
+    "forms": [
+      "wellness",
+      "spa",
+      "yoga",
+      "massage"
+    ],
+    "conventionalHues": [
+      {
+        "from": 120.0,
+        "to": 200.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "key": {
+        "ideal": 0.8429,
+        "tolerance": 0.05,
+        "strength": 0.8
+      },
+      "contrast": {
+        "ideal": 0.3192,
+        "tolerance": 0.085,
+        "strength": 0.8
+      },
+      "chroma": {
+        "ideal": 0.05,
+        "tolerance": 0.03,
+        "strength": 0.6
+      }
+    },
+    "summary": "sage, teal, soft, light"
+  },
+  {
+    "id": "restaurant",
+    "forms": [
+      "restaurant",
+      "food",
+      "bistro",
+      "diner",
+      "eatery"
+    ],
+    "conventionalHues": [
+      {
+        "from": 20.0,
+        "to": 70.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "temperature": {
+        "ideal": 0.6,
+        "tolerance": 0.25,
+        "strength": 0.9
+      }
+    },
+    "summary": "warm reds and oranges"
+  },
+  {
+    "id": "coffee",
+    "forms": [
+      "coffee",
+      "coffee roaster",
+      "coffee shop",
+      "cafe",
+      "espresso"
+    ],
+    "conventionalHues": [
+      {
+        "from": 40.0,
+        "to": 80.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "key": {
+        "ideal": 0.55,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.07,
+        "tolerance": 0.03,
+        "strength": 0.7
+      },
+      "temperature": {
+        "ideal": 0.4,
+        "tolerance": 0.25,
+        "strength": 0.6
+      }
+    },
+    "summary": "browns, cream, roasted"
+  },
+  {
+    "id": "bakery",
+    "forms": [
+      "bakery",
+      "baker",
+      "patisserie",
+      "bread"
+    ],
+    "conventionalHues": [
+      {
+        "from": 60.0,
+        "to": 95.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "key": {
+        "ideal": 0.86,
+        "tolerance": 0.06,
+        "strength": 0.8
+      },
+      "contrast": {
+        "ideal": 0.35,
+        "tolerance": 0.12,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.05,
+        "tolerance": 0.03,
+        "strength": 0.5
+      },
+      "temperature": {
+        "ideal": 0.6,
+        "tolerance": 0.25,
+        "strength": 0.9
+      }
+    },
+    "summary": "cream, ochre, warm light"
+  },
+  {
+    "id": "organic",
+    "forms": [
+      "organic",
+      "grocery",
+      "groceries",
+      "supermarket",
+      "farm shop"
+    ],
+    "conventionalHues": [
+      {
+        "from": 110.0,
+        "to": 150.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "chroma": {
+        "ideal": 0.07,
+        "tolerance": 0.03,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": 0.2,
+        "tolerance": 0.3,
+        "strength": 0.4
+      }
+    },
+    "summary": "greens, natural"
+  },
+  {
+    "id": "tech",
+    "forms": [
+      "tech",
+      "saas",
+      "software",
+      "technology",
+      "startup"
+    ],
+    "conventionalHues": [
+      {
+        "from": 250.0,
+        "to": 290.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "key": {
+        "ideal": 0.86,
+        "tolerance": 0.06,
+        "strength": 0.8
+      },
+      "contrast": {
+        "ideal": 0.35,
+        "tolerance": 0.12,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.05,
+        "tolerance": 0.03,
+        "strength": 0.5
+      }
+    },
+    "summary": "blue to violet, light"
+  },
+  {
+    "id": "ai",
+    "forms": [
+      "ai",
+      "artificial intelligence",
+      "machine learning"
+    ],
+    "conventionalHues": [
+      {
+        "from": 270.0,
+        "to": 320.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "key": {
+        "ideal": 0.28,
+        "tolerance": 0.1,
+        "strength": 0.8
+      },
+      "contrast": {
+        "ideal": 0.6538,
+        "tolerance": 0.02,
+        "strength": 0.8
+      },
+      "chroma": {
+        "ideal": 0.1154,
+        "tolerance": 0.04,
+        "strength": 0.64
+      },
+      "spread": {
+        "ideal": 0.45,
+        "tolerance": 0.2,
+        "strength": 0.3
+      }
+    },
+    "summary": "violet, dark, vivid accents"
+  },
+  {
+    "id": "energy",
+    "forms": [
+      "energy",
+      "solar",
+      "renewable energy",
+      "utility"
+    ],
+    "conventionalHues": [
+      {
+        "from": 90.0,
+        "to": 150.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "chroma": {
+        "ideal": 0.07,
+        "tolerance": 0.03,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": 0.2,
+        "tolerance": 0.3,
+        "strength": 0.4
+      }
+    },
+    "summary": "green and yellow"
+  },
+  {
+    "id": "real-estate",
+    "forms": [
+      "real estate",
+      "property",
+      "realtor",
+      "estate agent"
+    ],
+    "conventionalHues": [
+      {
+        "from": 220.0,
+        "to": 260.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "contrast": {
+        "ideal": 0.7,
+        "tolerance": 0.12,
+        "strength": 0.6
+      },
+      "chroma": {
+        "ideal": 0.05,
+        "tolerance": 0.02,
+        "strength": 0.6
+      },
+      "spread": {
+        "ideal": 0.1731,
+        "tolerance": 0.1,
+        "strength": 0.7
+      },
+      "neutral": {
+        "ideal": 0.6357,
+        "tolerance": 0.1,
+        "strength": 0.8
+      }
+    },
+    "summary": "navy plus neutrals"
+  },
+  {
+    "id": "legal",
+    "forms": [
+      "legal",
+      "law",
+      "law firm",
+      "lawyer",
+      "attorney"
+    ],
+    "conventionalHues": [
+      {
+        "from": 240.0,
+        "to": 270.0,
+        "weight": 0.9
+      },
+      {
+        "from": 80.0,
+        "to": 95.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "key": {
+        "ideal": 0.28,
+        "tolerance": 0.1,
+        "strength": 0.8
+      },
+      "contrast": {
+        "ideal": 0.6091,
+        "tolerance": 0.035,
+        "strength": 0.6
+      },
+      "chroma": {
+        "ideal": 0.06,
+        "tolerance": 0.03,
+        "strength": 0.6
+      },
+      "spread": {
+        "ideal": 0.2,
+        "tolerance": 0.15,
+        "strength": 0.6
+      },
+      "neutral": {
+        "ideal": 0.55,
+        "tolerance": 0.2,
+        "strength": 0.6
+      }
+    },
+    "summary": "navy and gold, dark, serious"
+  },
+  {
+    "id": "education",
+    "forms": [
+      "education",
+      "school",
+      "university",
+      "edtech",
+      "academy"
+    ],
+    "conventionalHues": [],
+    "conventionalAxes": {
+      "contrast": {
+        "ideal": 0.75,
+        "tolerance": 0.12,
+        "strength": 0.8
+      },
+      "chroma": {
+        "ideal": 0.15,
+        "tolerance": 0.04,
+        "strength": 0.8
+      },
+      "spread": {
+        "ideal": 0.45,
+        "tolerance": 0.2,
+        "strength": 0.3
+      }
+    },
+    "summary": "vivid, many hues"
+  },
+  {
+    "id": "fashion",
+    "forms": [
+      "fashion",
+      "luxury fashion",
+      "luxury brand",
+      "apparel",
+      "boutique"
+    ],
+    "conventionalHues": [],
+    "conventionalAxes": {
+      "key": {
+        "ideal": 0.28,
+        "tolerance": 0.1,
+        "strength": 0.8
+      },
+      "contrast": {
+        "ideal": 0.5,
+        "tolerance": 0.15,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.0491,
+        "tolerance": 0.02,
+        "strength": 0.6
+      },
+      "spread": {
+        "ideal": 0.15,
+        "tolerance": 0.1,
+        "strength": 0.7
+      },
+      "neutral": {
+        "ideal": 0.7,
+        "tolerance": 0.15,
+        "strength": 0.8
+      }
+    },
+    "summary": "black, white, neutrals, gold accent"
+  },
+  {
+    "id": "beauty",
+    "forms": [
+      "beauty",
+      "cosmetics",
+      "makeup",
+      "skincare",
+      "salon"
+    ],
+    "conventionalHues": [
+      {
+        "from": 330.0,
+        "to": 40.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "key": {
+        "ideal": 0.86,
+        "tolerance": 0.06,
+        "strength": 0.8
+      },
+      "contrast": {
+        "ideal": 0.35,
+        "tolerance": 0.12,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.05,
+        "tolerance": 0.03,
+        "strength": 0.5
+      }
+    },
+    "summary": "pinks and nudes, pale"
+  },
+  {
+    "id": "sports",
+    "forms": [
+      "sports",
+      "sport",
+      "fitness",
+      "gym",
+      "athletic"
+    ],
+    "conventionalHues": [
+      {
+        "from": 20.0,
+        "to": 40.0,
+        "weight": 0.9
+      },
+      {
+        "from": 250.0,
+        "to": 270.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "contrast": {
+        "ideal": 0.75,
+        "tolerance": 0.12,
+        "strength": 0.8
+      },
+      "chroma": {
+        "ideal": 0.15,
+        "tolerance": 0.04,
+        "strength": 0.8
+      },
+      "spread": {
+        "ideal": 0.45,
+        "tolerance": 0.2,
+        "strength": 0.3
+      }
+    },
+    "summary": "red and blue, high contrast"
+  },
+  {
+    "id": "automotive",
+    "forms": [
+      "automotive",
+      "car",
+      "cars",
+      "auto",
+      "dealership"
+    ],
+    "conventionalHues": [
+      {
+        "from": 20.0,
+        "to": 35.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "key": {
+        "ideal": 0.28,
+        "tolerance": 0.1,
+        "strength": 0.8
+      },
+      "contrast": {
+        "ideal": 0.5,
+        "tolerance": 0.15,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.0491,
+        "tolerance": 0.02,
+        "strength": 0.6
+      },
+      "spread": {
+        "ideal": 0.15,
+        "tolerance": 0.1,
+        "strength": 0.7
+      },
+      "neutral": {
+        "ideal": 0.7,
+        "tolerance": 0.15,
+        "strength": 0.8
+      }
+    },
+    "summary": "dark neutrals, red accent"
+  },
+  {
+    "id": "travel",
+    "forms": [
+      "travel",
+      "hospitality",
+      "hotel",
+      "tourism",
+      "resort"
+    ],
+    "conventionalHues": [
+      {
+        "from": 200.0,
+        "to": 240.0,
+        "weight": 0.9
+      },
+      {
+        "from": 50.0,
+        "to": 80.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "key": {
+        "ideal": 0.75,
+        "tolerance": 0.1,
+        "strength": 0.5
+      },
+      "contrast": {
+        "ideal": 0.4,
+        "tolerance": 0.15,
+        "strength": 0.4
+      },
+      "chroma": {
+        "ideal": 0.07,
+        "tolerance": 0.03,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": 0.7,
+        "tolerance": 0.2,
+        "strength": 0.7
+      }
+    },
+    "summary": "sea blue and sand"
+  },
+  {
+    "id": "construction",
+    "forms": [
+      "construction",
+      "industrial",
+      "builder",
+      "contractor"
+    ],
+    "conventionalHues": [
+      {
+        "from": 75.0,
+        "to": 100.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "contrast": {
+        "ideal": 0.7,
+        "tolerance": 0.12,
+        "strength": 0.6
+      },
+      "chroma": {
+        "ideal": 0.06,
+        "tolerance": 0.03,
+        "strength": 0.6
+      },
+      "spread": {
+        "ideal": 0.2,
+        "tolerance": 0.15,
+        "strength": 0.6
+      },
+      "neutral": {
+        "ideal": 0.55,
+        "tolerance": 0.2,
+        "strength": 0.6
+      }
+    },
+    "summary": "yellow and charcoal"
+  },
+  {
+    "id": "pets",
+    "forms": [
+      "pets",
+      "pet",
+      "pet shop",
+      "pet care",
+      "veterinary"
+    ],
+    "conventionalHues": [
+      {
+        "from": 40.0,
+        "to": 80.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "key": {
+        "ideal": 0.75,
+        "tolerance": 0.1,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.12,
+        "tolerance": 0.04,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": 0.4929,
+        "tolerance": 0.125,
+        "strength": 0.9
+      },
+      "spread": {
+        "ideal": 0.45,
+        "tolerance": 0.2,
+        "strength": 0.3
+      }
+    },
+    "summary": "warm, friendly"
+  },
+  {
+    "id": "gaming",
+    "forms": [
+      "gaming",
+      "games",
+      "game",
+      "esports",
+      "video games"
+    ],
+    "conventionalHues": [
+      {
+        "from": 290.0,
+        "to": 330.0,
+        "weight": 0.9
+      },
+      {
+        "from": 140.0,
+        "to": 160.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "key": {
+        "ideal": 0.28,
+        "tolerance": 0.1,
+        "strength": 0.8
+      },
+      "contrast": {
+        "ideal": 0.6458,
+        "tolerance": 0.02,
+        "strength": 0.7
+      },
+      "chroma": {
+        "ideal": 0.1307,
+        "tolerance": 0.04,
+        "strength": 0.72
+      },
+      "spread": {
+        "ideal": 0.6,
+        "tolerance": 0.2,
+        "strength": 0.5
+      },
+      "neutral": {
+        "ideal": 0.1,
+        "tolerance": 0.1,
+        "strength": 0.5
+      }
+    },
+    "summary": "neon on dark"
+  },
+  {
+    "id": "environment",
+    "forms": [
+      "environment",
+      "environmental",
+      "nonprofit",
+      "non profit",
+      "charity"
+    ],
+    "conventionalHues": [
+      {
+        "from": 130.0,
+        "to": 160.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {
+      "chroma": {
+        "ideal": 0.07,
+        "tolerance": 0.03,
+        "strength": 0.6
+      },
+      "temperature": {
+        "ideal": 0.2,
+        "tolerance": 0.3,
+        "strength": 0.4
+      }
+    },
+    "summary": "greens"
+  },
+  {
+    "id": "logistics",
+    "forms": [
+      "logistics",
+      "shipping",
+      "delivery",
+      "freight",
+      "courier"
+    ],
+    "conventionalHues": [
+      {
+        "from": 250.0,
+        "to": 270.0,
+        "weight": 0.9
+      },
+      {
+        "from": 40.0,
+        "to": 60.0,
+        "weight": 0.9
+      }
+    ],
+    "conventionalAxes": {},
+    "summary": "blue and orange"
+  },
+  {
+    "id": "mountain-landscape",
+    "forms": [
+      "mount fuji",
+      "mountain landscape",
+      "alps"
+    ],
+    "conventionalHues": [
+      {
+        "from": 200.0,
+        "to": 270.0,
+        "weight": 0.8
+      },
+      {
+        "from": 120.0,
+        "to": 160.0,
+        "weight": 0.4
+      }
+    ],
+    "conventionalAxes": {
+      "key": {
+        "ideal": 0.86,
+        "tolerance": 0.06,
+        "strength": 0.8
+      },
+      "contrast": {
+        "ideal": 0.35,
+        "tolerance": 0.12,
+        "strength": 0.5
+      },
+      "chroma": {
+        "ideal": 0.05,
+        "tolerance": 0.03,
+        "strength": 0.5
+      },
+      "temperature": {
+        "ideal": -0.6,
+        "tolerance": 0.25,
+        "strength": 0.9
+      }
+    },
+    "summary": "slate blues, snow whites and pine greens",
+    "group": "place",
+    "title": "Mountains"
+  }
+]

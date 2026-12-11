@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "kp-0001",
+  "name": "Ember field",
+  "tones": [
+    { "oklch": [0.9600, 0.0150, 85.00], "weight": 0.40 },
+    { "oklch": [0.7400, 0.0800, 70.00], "weight": 0.25 },
+    { "oklch": [0.5200, 0.1100, 50.00], "weight": 0.15 },
+    { "oklch": [0.5900, 0.1700, 35.00], "weight": 0.10, "accent": true },
+    { "oklch": [0.2400, 0.0300, 55.00], "weight": 0.10 }
+  ],
+  "tags": {
+    "mood": ["warm", "earthy"],
+    "light": [],
+    "season": ["autumn"],
+    "material": ["wood"],
+    "place": [],
+    "era": [],
+    "audience": [],
+    "industry": ["coffee"]
+  },
+  "lens": { "coffee": "fit" },
+  "source": { "kind": "original", "note": "" },
+  "curator": "visar",
+  "added": "2026-12-07",
+  "revision": 1
+}

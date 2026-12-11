@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "kp-0007",
+  "name": "Midnight teal",
+  "tones": [
+    { "oklch": [0.9454, 0.0096, 196.99], "weight": 0.20 },
+    { "oklch": [0.7530, 0.0438, 196.26], "weight": 0.20 },
+    { "oklch": [0.5126, 0.0680, 195.24], "weight": 0.20, "accent": true },
+    { "oklch": [0.3409, 0.0482, 193.05], "weight": 0.20 },
+    { "oklch": [0.2025, 0.0239, 195.43], "weight": 0.20 }
+  ],
+  "tags": {
+    "mood": ["cool", "elegant", "serious"],
+    "light": [],
+    "season": ["winter"],
+    "material": ["patina"],
+    "place": ["urban"],
+    "era": [],
+    "audience": ["mature"],
+    "industry": []
+  },
+  "lens": {},
+  "source": { "kind": "original", "note": "" },
+  "curator": "visar",
+  "added": "2026-12-07",
+  "revision": 1
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "kp-0011",
+  "name": "Olive grove",
+  "tones": [
+    { "oklch": [0.9567, 0.0147, 98.29], "weight": 0.20 },
+    { "oklch": [0.8331, 0.0525, 101.39], "weight": 0.20 },
+    { "oklch": [0.6240, 0.0801, 104.22], "weight": 0.20, "accent": true },
+    { "oklch": [0.4349, 0.0601, 104.91], "weight": 0.20 },
+    { "oklch": [0.2317, 0.0249, 104.68], "weight": 0.20 }
+  ],
+  "tags": {
+    "mood": ["earthy", "warm"],
+    "light": [],
+    "season": ["autumn"],
+    "material": ["patina"],
+    "place": ["urban"],
+    "era": ["seventies"],
+    "audience": ["professional"],
+    "industry": []
+  },
+  "lens": {},
+  "source": { "kind": "original", "note": "" },
+  "curator": "visar",
+  "added": "2026-12-07",
+  "revision": 1
+}
